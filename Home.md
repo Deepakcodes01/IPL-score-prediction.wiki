@@ -19,6 +19,30 @@ This project aims to predict the scores of Indian Premier League (IPL) cricket m
 **## Dataset**
 Make sure you have the IPL dataset [ipl_dataset.csv](https://github.com/user-attachments/files/17245655/ipl_data.csv). This file contains important historical match information.
 
+## Installation
 
+1. **Clone the repository:**
 
-> 
+    ```bash
+    git clone https://github.com/yourusername/ipl-score-prediction.git
+    cd ipl-score-prediction
+    ```
+
+2. **Install required libraries:** Create a `requirements.txt` file and add the following:
+
+    ```
+    numpy
+    pandas
+    matplotlib
+    seaborn
+    scikit-learn
+    keras
+    tensorflow
+    ipywidgets
+    ```
+
+3. **Run the installation command:**
+
+    ```bash
+    pip install -r requirements.txt
+    ```
