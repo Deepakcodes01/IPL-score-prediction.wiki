@@ -24,8 +24,8 @@ Make sure you have the IPL dataset [ipl_dataset.csv](https://github.com/user-att
 1. **Clone the repository:**
 
     ```bash
-    git clone https://github.com/yourusername/ipl-score-prediction.git
-    cd ipl-score-prediction
+    git clone https://github.com/Deepakcodes01/IPL-score-prediction.git
+    cd IPL-score-prediction
     ```
 
 2. **Install required libraries:** Create a `requirements.txt` file and add the following:
